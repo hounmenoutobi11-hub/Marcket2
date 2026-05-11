@@ -24,7 +24,6 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'constan', sans-serif;
-    position: relative;
 }
 
 body {
@@ -548,4 +547,279 @@ ul {
 
 .footer_content_part2_right{
     margin-right: 28px;
-}z
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .header_content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .menu {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #353434;
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    /* right: 0; */
+    z-index: 100;
+    padding: 20px 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .menu.open {
+        display: flex;
+    }
+
+    .menu_toggle {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    /* HERO */
+    .hero_title {
+        width: 100%;
+        font-size: 40px;
+        line-height: 45px;
+    }
+
+    .hero_content_img {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* ABOUT US */
+    .about_us_desc {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .about_us_img_content {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* ABOUT GRANDMA */
+    .about_content_part {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .about_content_left_part,
+    .about_content_left_part img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about_content_right_part p {
+        width: 100%;
+    }
+
+    /* REVIEWS */
+    .reviews-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .review-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .review-text {
+        width: 100%;
+    }
+
+    /* FOOTER */
+    .footer_content_part1 {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer_content_part1_2,
+    .footer_content_part1_1 {
+        margin-right: 0;
+    }
+
+    .footer_content_part1_3_1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .footer_content_part2 {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 0 20px;
+    }
+
+    /* HEADER */
+    .header_content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background: #353434;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 200px;
+        padding: 20px;
+        border-radius: 10px;
+        z-index: 1000;
+    }
+
+    .menu.open {
+        display: flex;
+    }
+
+    .menu a {
+        color: white;
+    }
+
+    .menu_toggle {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    /* HERO */
+    .hero_title {
+        width: 100%;
+        font-size: 38px;
+        line-height: 45px;
+        text-align: center;
+    }
+
+    .hero_content {
+        margin-top: 60px;
+    }
+
+    .hero_content_img {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .img2 {
+        padding-top: 0;
+    }
+
+    .flor_ic,
+    .social {
+        display: none;
+    }
+
+    /* BUTTON */
+    .button_see_Menu {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    /* ABOUT US */
+    .about_us_desc {
+        width: 100%;
+        font-size: 16px;
+        padding: 0 10px;
+    }
+
+    .about_us_img_content {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /* ABOUT GRANDMA */
+    .about_content_part {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .about_content_left_part {
+        width: 100%;
+        height: auto;
+    }
+
+    .about_content_right_part {
+        margin-top: 0;
+        align-items: center;
+    }
+
+    .about_content_right_part p {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* REVIEWS */
+    .reviews-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .review-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .review-text {
+        width: 100%;
+    }
+
+    /* FOOTER */
+    .footer_content_part1 {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .footer_content_part1_2,
+    .footer_content_part1_1 {
+        margin-right: 0;
+    }
+
+    .footer_content_part2 {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer_content_part1_3_1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .footer_content_part1_3_2 {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+    }
+}
